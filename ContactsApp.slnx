@@ -1,3 +1,7 @@
 <Solution>
-  <Project Path="ContactsApp/ContactsApp.csproj" />
+  <Project Path="ContactsApp.IntegrationTests/ContactsApp.IntegrationTests.csproj" Id="590fea07-a92d-4a8f-b2fb-e518b540f125" />
+  <Project Path="E:/repos/WebApp/ContactsApp/ContactsApp.Application/ContactsApp.Application.csproj" />
+  <Project Path="E:/repos/WebApp/ContactsApp/ContactsApp.Domain/ContactsApp.Domain.csproj" />
+  <Project Path="E:/repos/WebApp/ContactsApp/ContactsApp.Infrastructure/ContactsApp.Infrastructure.csproj" />
+  <Project Path="E:/repos/WebApp/ContactsApp/ContactsApp/ContactsApp.API.csproj" />
 </Solution>
